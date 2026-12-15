@@ -3,9 +3,6 @@
 How much accuracy does a frozen image classifier lose when its input images are compressed by
 learned codecs trained for MSE (that is, for human viewers), compared with classic JPEG?
 
-This is the first baseline of my undergraduate research on **coding for machines** at the
-Visual Computing Research Group (VisCo), Federal University of Santa Maria (UFSM), Brazil,
-advised by Prof. Thiago L. T. da Silveira.
 
 ![Rate-accuracy on Imagenette](rate_accuracy.png)
 
