@@ -1,0 +1,5 @@
+torch
+torchvision
+compressai
+matplotlib
+pillow

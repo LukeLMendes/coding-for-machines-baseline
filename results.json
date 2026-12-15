@@ -1,0 +1,128 @@
+[
+  {
+    "codec": "original",
+    "quality": null,
+    "bpp": 24.0,
+    "top1": 0.9
+  },
+  {
+    "codec": "jpeg",
+    "quality": 5,
+    "bpp": 0.312703857421875,
+    "top1": 0.38
+  },
+  {
+    "codec": "jpeg",
+    "quality": 10,
+    "bpp": 0.435128173828125,
+    "top1": 0.65
+  },
+  {
+    "codec": "jpeg",
+    "quality": 20,
+    "bpp": 0.632474365234375,
+    "top1": 0.76
+  },
+  {
+    "codec": "jpeg",
+    "quality": 40,
+    "bpp": 0.9268994140625,
+    "top1": 0.8
+  },
+  {
+    "codec": "jpeg",
+    "quality": 75,
+    "bpp": 1.5295263671875,
+    "top1": 0.87
+  },
+  {
+    "codec": "bmshj2018-hyperprior",
+    "quality": 1,
+    "bpp": 0.15792358107864857,
+    "top1": 0.57
+  },
+  {
+    "codec": "bmshj2018-hyperprior",
+    "quality": 2,
+    "bpp": 0.23716593883931636,
+    "top1": 0.69
+  },
+  {
+    "codec": "bmshj2018-hyperprior",
+    "quality": 3,
+    "bpp": 0.34606930918991563,
+    "top1": 0.77
+  },
+  {
+    "codec": "bmshj2018-hyperprior",
+    "quality": 4,
+    "bpp": 0.4962874725461006,
+    "top1": 0.87
+  },
+  {
+    "codec": "bmshj2018-hyperprior",
+    "quality": 6,
+    "bpp": 0.9523064434528351,
+    "top1": 0.9
+  },
+  {
+    "codec": "mbt2018-mean",
+    "quality": 1,
+    "bpp": 0.15429871749132873,
+    "top1": 0.51
+  },
+  {
+    "codec": "mbt2018-mean",
+    "quality": 2,
+    "bpp": 0.22959334433078765,
+    "top1": 0.72
+  },
+  {
+    "codec": "mbt2018-mean",
+    "quality": 3,
+    "bpp": 0.3359229849278927,
+    "top1": 0.79
+  },
+  {
+    "codec": "mbt2018-mean",
+    "quality": 4,
+    "bpp": 0.483707872480154,
+    "top1": 0.87
+  },
+  {
+    "codec": "mbt2018-mean",
+    "quality": 6,
+    "bpp": 0.9334006437659264,
+    "top1": 0.89
+  },
+  {
+    "codec": "cheng2020-anchor",
+    "quality": 1,
+    "bpp": 0.14081760916858913,
+    "top1": 0.6
+  },
+  {
+    "codec": "cheng2020-anchor",
+    "quality": 2,
+    "bpp": 0.2088149232789874,
+    "top1": 0.67
+  },
+  {
+    "codec": "cheng2020-anchor",
+    "quality": 3,
+    "bpp": 0.2980305854231119,
+    "top1": 0.75
+  },
+  {
+    "codec": "cheng2020-anchor",
+    "quality": 4,
+    "bpp": 0.4369346833974123,
+    "top1": 0.86
+  },
+  {
+    "codec": "cheng2020-anchor",
+    "quality": 6,
+    "bpp": 0.8265265436470508,
+    "top1": 0.9
+  }
+]
